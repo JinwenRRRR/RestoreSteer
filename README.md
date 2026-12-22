@@ -22,7 +22,7 @@ RestoreSteer uses the degraded image to guide the editor throughout sampling. **
 
 ## RestoreSteerV2
 
-Coming soon.
+❗❗❗**We acknowledge that RestoreSteer is a relatively complex controller. We’ve developed a simpler control version, which will be released soon — stay tuned!**
 
 ## Setup
 
