@@ -1,0 +1,16 @@
+# Install a CUDA-compatible torch/torchvision pair first. Reference pair:
+torch==2.5.0
+torchvision==0.20.0
+# Exact development revision installed in the inspected inference environment:
+diffusers @ git+https://github.com/huggingface/diffusers@4757c7c465157ce843294424a5dd9fcd24f52cb2
+transformers==4.57.1
+accelerate==1.5.2
+peft==0.19.1
+safetensors==0.8.0
+numpy==1.26.0
+scipy==1.15.2
+scikit-image==0.25.2
+Pillow==10.4.0
+lpips==0.1.4
+sentencepiece==0.2.0
+protobuf==5.29.6

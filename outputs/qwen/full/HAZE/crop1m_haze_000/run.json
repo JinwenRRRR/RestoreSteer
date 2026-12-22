@@ -1,0 +1,27 @@
+{
+  "signature": [
+    "a5fa005138f4c01c26f42fc2a4ce0820b2dc7bc0f8d5eaf0be2dbd6af2a2c40b",
+    "/data2/liangjinwen/models/image/Qwen-Image-Edit-2511",
+    "qwen",
+    "full",
+    "HAZE",
+    "9bef986d8e3eade18de816f9ab034da06bf221b773374a2c030484bc3e7153e6",
+    [
+      544,
+      400
+    ]
+  ],
+  "sha256": "74f0728136f7d6b22c2e3bd14c9eec84eb3f8b3aa45663c839db8b0116d8f975",
+  "writes": [
+    5,
+    15,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "BLUR": "Remove motion blur and restore a sharp, natural image while preserving the original content, geometry, identity, colors, and text.",
+  "COLORIZATION": "Colorize this grayscale image with natural, realistic, and semantically plausible colors while preserving the original content, geometry, identity, lighting, text, and fine details.",
+  "HAZE": "Remove haze and restore clear visibility and natural contrast while preserving the original content, geometry, identity, colors, and text.",
+  "LOW_LIGHT": "Correct low-light degradation and restore natural brightness and contrast while preserving the original content, geometry, identity, colors, and text.",
+  "NOISE": "Remove image noise and restore clean, natural details while preserving the original content, geometry, identity, colors, and text.",
+  "SUPER_RESOLUTION": "Upscale the image by 4x and restore natural high-resolution details while preserving the original content, geometry, identity, colors, and text."
+}
