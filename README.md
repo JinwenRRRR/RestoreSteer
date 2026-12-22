@@ -8,7 +8,7 @@
 
 ## 🔥 Latest News
 
-- **[Dec 17, 2026]** We created the RestoreSteer code repository.
+- **[Dec 2026]** We created the RestoreSteer code repository.
 - **[Dec 2026]** We’re excited to share that **RestoreSteer** has been accepted at **ICLR 2027**!
 
 ## RestoreSteer: Adaptive Flow Control for Faithful Image Restoration
